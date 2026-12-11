@@ -1,4 +1,4 @@
-<h1 align="center">Eduardo dos Santos Araujo</h1>
+<h1 align="center">EDUARDO DOS SANTOS ARAUJO</h1>
 
 <p align="center">
   <a href="https://github.com/Hourives">
